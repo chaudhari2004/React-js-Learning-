@@ -21,12 +21,12 @@ function Reset(){
     <h1>Count : {count}</h1>
     <h1>This is a counter application</h1>
 
-   <button onClick={Increase}>Increase </button>
+   <button onClick={Increase}>Increase +  </button>
 
  
-    <button onClick={Decrease}> Decrease </button>
+    <button onClick={Decrease}> Decrease  - </button>
 
-    <button onClick={Reset}> Reset </button>
+    <button onClick={Reset}> Reset  </button>
   
     
     
