@@ -1,16 +1,30 @@
-# React + Vite
+# Counter App Using Props Drilling
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## About Project
+A simple Counter App built using React.js to understand Props Drilling and component communication.
 
-Currently, two official plugins are available:
+## Technology Used
+- React.js
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
+- Increment Counter
+- Decrement Counter
+- Reset Counter
+- Passing data using Props
+- Parent-Child Component Communication
 
-## React Compiler
+## Components
+- App.jsx – Manages state and functions.
+- Parent.jsx – Passes props to Child.
+- Child.jsx – Passes props to Counter.
+- Counter.jsx – Displays counter and buttons.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## How to Run
 
-## Expanding the ESLint configuration
+```bash
+npm install
+npm run dev
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Learning Purpose
+Created for learning React Props, useState, and Props Drilling.
