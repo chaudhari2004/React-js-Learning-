@@ -3,7 +3,7 @@
 ## About Project
 A simple React.js project demonstrating how to fetch data from an API and display it on the UI.
 
-## Technology Used
+## Technology Used.
 - React.js
 
 ## Concepts Covered
